@@ -7,3 +7,8 @@
   <a href="https://github.com/ehabhosam">GitHub</a> • 
   <a href="https://ehabhosam.vercel.app">Portfolio</a>
 </p>
+
+<h4 align="left">Skills</h4>
+<p align="left">
+  <a href="https://github.com/ehabhosam/skills">Agent skills I share</a>
+</p>
